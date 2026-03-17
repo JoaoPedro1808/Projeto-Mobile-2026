@@ -44,6 +44,6 @@ Cenário 5 - Cancelar um agendamento
 
 - **Dado** que eu queira cancelar.
 - **E** esteja logado no sistema.
-- **E** tenha ****agendado uma quadra.
+- **E** tenha ja tenha agendado um espaço.
 - **Quando** eu clicar no botão de cancelar.
 - **Então** cancele o meu agendamento no espaço.
